@@ -314,7 +314,7 @@ const ContactSection = ({ preselectedService = "" }) => {
                   className="w-full bg-blue-700 hover:bg-blue-800 disabled:bg-blue-400 text-white font-semibold py-4 rounded-xl transition-all hover:shadow-lg flex items-center justify-center gap-2 text-base">
                   {loading ? <><div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"/>Sending...</> : <>Send Message <Send size={18}/></>}
                 </button>
-                <p className="text-gray-400 text-xs text-center mt-3">Sent securely to risktechbrokers@gmail.com</p>
+                <p className="text-gray-400 text-xs text-center mt-3">Sent securely to the RiskTech team</p>
               </form>
             )}
           </motion.div>
@@ -328,7 +328,7 @@ const ContactSection = ({ preselectedService = "" }) => {
             {[
               {icon:Phone, color:"bg-blue-100 text-blue-700",   label:"Phone",  value:"0913 420 6766",              href:"tel:+2349134206766"},
               {icon:MessageCircle, color:"bg-emerald-100 text-emerald-700", label:"WhatsApp (customer care)", value:"0913 420 6766", href:waLink("Hello RiskTech, I would like some help with insurance."), ext:true},
-              {icon:Mail,  color:"bg-green-100 text-green-700", label:"Email",  value:"risktechbrokers@gmail.com", href:"mailto:risktechbrokers@gmail.com"},
+              {icon:Mail,  color:"bg-green-100 text-green-700", label:"Email",  value:"operations@risktechinsurance.com", href:"mailto:operations@risktechinsurance.com"},
               {icon:MapPin,color:"bg-orange-100 text-orange-700",label:"Office",value:"Shop 41, Alakija Shopping Complex, WAEC Street, Jibowu, Yaba, Lagos.", href:null},
             ].map(c=>{
               const Icon=c.icon;

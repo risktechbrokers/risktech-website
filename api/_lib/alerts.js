@@ -2,9 +2,9 @@
 // Turned on by Vercel settings; if they are missing, alerts are simply skipped (nothing breaks).
 //   EMAILJS_PRIVATE_KEY         EmailJS > Account > API keys > Private key
 //   EMAILJS_ALERT_TEMPLATE_ID   a template whose "To email" is {{to_email}} (falls back to the order template)
-//   ALERT_EMAIL_COMPANY         defaults to risktechbrokers@gmail.com
+//   ALERT_EMAIL_COMPANY         defaults to risktechbrokers@gmail.com (staff alerts stay on the Gmail unless this is set)
 //   ALERT_EMAIL_PERSONAL        Head of IT's own email
-import { CONTACT_EMAIL } from '../../shared/motor.js';
+const ALERT_DEFAULT = 'risktechbrokers@gmail.com';
 
 const SERVICE_ID = 'service_r9hj031';
 const ORDER_TEMPLATE_ID = 'template_20jtn8c';
@@ -16,7 +16,7 @@ export const alertsEnabled = () => !!process.env.EMAILJS_PRIVATE_KEY;
 
 // Who gets which alert
 function recipients(kind) {
-  const company = process.env.ALERT_EMAIL_COMPANY || CONTACT_EMAIL;
+  const company = process.env.ALERT_EMAIL_COMPANY || ALERT_DEFAULT;
   const personal = process.env.ALERT_EMAIL_PERSONAL || '';
   const both = [company, personal].filter(Boolean);
   const map = { issued: [company], corrected: both, cancelled: both, login: [personal || company] };

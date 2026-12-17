@@ -130,8 +130,8 @@ const Footer = ({ navigate = () => {} }) => {
               </div>
               <div className="flex gap-3">
                 <Mail size={15} className="text-blue-300 mt-0.5 flex-shrink-0" />
-                <a href="mailto:risktechbrokers@gmail.com" className="text-blue-200/70 hover:text-white text-sm transition-colors break-all">
-                  risktechbrokers@gmail.com
+                <a href="mailto:operations@risktechinsurance.com" className="text-blue-200/70 hover:text-white text-sm transition-colors break-all">
+                  operations@risktechinsurance.com
                 </a>
               </div>
               <div className="flex gap-3">

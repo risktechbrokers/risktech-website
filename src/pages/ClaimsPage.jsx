@@ -300,8 +300,8 @@ const ClaimsPage = ({ navigate }) => {
               <a href="tel:+2349134206766" className="flex items-center gap-2 bg-white text-blue-700 font-bold px-4 py-3 rounded-xl hover:bg-blue-50 transition-colors text-sm">
                 <Phone size={16}/> 0913 420 6766
               </a>
-              <a href="mailto:risktechbrokers@gmail.com" className="flex items-center gap-2 bg-white/15 text-white font-semibold px-4 py-3 rounded-xl hover:bg-white/25 transition-colors text-sm mt-2">
-                <Mail size={16}/> risktechbrokers@gmail.com
+              <a href="mailto:operations@risktechinsurance.com" className="flex items-center gap-2 bg-white/15 text-white font-semibold px-4 py-3 rounded-xl hover:bg-white/25 transition-colors text-sm mt-2">
+                <Mail size={16}/> operations@risktechinsurance.com
               </a>
             </div>
 

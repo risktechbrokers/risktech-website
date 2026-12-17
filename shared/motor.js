@@ -31,7 +31,7 @@ export const BANK = {
 export const WHATSAPP = '2349134206766';
 export const CONTACT_PHONE = '09134206766';
 export const CONTACT_PHONE_DISPLAY = '0913 420 6766';
-export const CONTACT_EMAIL = 'risktechbrokers@gmail.com';
+export const CONTACT_EMAIL = 'operations@risktechinsurance.com';
 
 // NPF's public page where customers download their own Certificate and Brown Card
 export const NPF_LOOKUP_URL = 'https://motor.npfinsurance.com/policy-lookup';
